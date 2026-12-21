@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.prod-container {
+  display: flex;
+  justify-content: center;
+  .prod-nav {
+    background-color: orange;
+    border-radius: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 8vh;
+    a {
+      text-align: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-size: 20px;
+      text-decoration: none;
+      color: white;
+      background-color: black;
+      border: 2px solid black;
+      border-radius: 10px;
+      width: 100px;
+      padding: 5px;
+    }
+  }
+}
+
+.products {
+    .cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 10px;
+        .card {
+            display: flex;
+            /* justify-content: center; */
+            padding: 5px;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            border-radius: 10px;
+            border: 2px solid black;
+            box-shadow: 0px 0px 10px black;
+            height: 75vh;
+            width: 25vw;
+            h1 {
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                text-transform: capitalize;
+                font-size: 17px;
+
+            }
+
+            h3{
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                text-transform: capitalize;
+               
+            }
+
+            img {
+                height: 200px;
+                width: 200px;
+                border-radius: 10px;
+
+            }
+
+            p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+                text-transform: capitalize;
+                
+            }
+        }
+    }
+}

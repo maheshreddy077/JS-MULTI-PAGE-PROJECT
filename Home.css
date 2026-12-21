@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  .home-nav {
+    background-color: orange;
+    border-radius: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+    height: 8vh;
+    a {
+      text-align: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-size: 20px;
+      text-decoration: none;
+      color: white;
+      background-color: black;
+      border: 2px solid black;
+      border-radius: 10px;
+      width: 100px;
+      padding: 5px;
+    }
+  }
+}
+
+.home-info {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    gap: 20px;
+  .about {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 40vw;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+    h1 {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      text-transform: capitalize;
+    }
+
+    h2 {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      text-transform: capitalize;
+      span {
+        font-family:
+          "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+        text-transform: capitalize;
+        color: red;
+      }
+    }
+
+    h3 {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      text-transform: capitalize;
+    }
+
+    p {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      text-transform: capitalize;
+      text-align: justify;
+    }
+
+    a {
+      text-align: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-size: 15px;
+      text-decoration: none;
+      color: white;
+      background-color: red;
+      border: 2px solid black;
+      border-radius: 10px;
+      width: 100px;
+      padding: 3px;
+    }
+  }
+
+  .icons {
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+
+    span {
+      padding: 5px;
+      i {
+        font-size: 20px;
+        color: whitesmoke;
+      }
+    }
+  }
+
+
+  .img {
+
+    img     {
+        height: 320px;
+        width: 30vw;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+  }
+}

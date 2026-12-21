@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.contact-container {
+  display: flex;
+  justify-content: center;
+  .contact-nav {
+    background-color: orange;
+    border-radius: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 8vh;
+    a {
+      text-align: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-size: 20px;
+      text-decoration: none;
+      color: white;
+      background-color: black;
+      border: 2px solid black;
+      border-radius: 10px;
+      width: 100px;
+      padding: 5px;
+    }
+  }
+}
+
+
+.contact {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    .cont-details {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 10px;
+        border: 1px solid black;
+        width: 20vw;
+        padding: 10px;
+        background-color: aqua;
+
+        input {
+            color: grey;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            text-align: center;
+            text-transform: capitalize;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 4px;
+        }
+
+        button {
+             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            text-align: center;
+            text-transform: capitalize;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 4px;
+            width: 100px;
+            background-color: red;
+            color: white;
+
+        }
+    }
+
+    .cont-card {
+        border-radius: 10px ;
+        border: 2px solid black;
+        width: 20vw;
+        padding: 5px;
+        background-color: red;
+
+        h3 {
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 15px;
+            text-transform: capitalize;
+            text-align: justify;
+
+        }
+    }
+}

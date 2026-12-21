@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.clock-container {
+  display: flex;
+  justify-content: center;
+  .clock-nav {
+    background-color: orange;
+    border-radius: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+    height: 8vh;
+    a {
+      text-align: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      font-size: 20px;
+      text-decoration: none;
+      color: white;
+      background-color: black;
+      border: 2px solid black;
+      border-radius: 10px;
+      width: 100px;
+      padding: 5px;
+    }
+  }
+}
+
+.full {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  .clock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    background-color: red;
+    color: white;
+    width: 300px;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 2px solid black;
+    font-family:
+      "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    .clck {
+      background-color: black;
+      color: white;
+      padding: 5px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      h1 {
+        span {
+          font-family:
+            "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+          font-size: 25px;
+        }
+      }
+    }
+  }
+}
